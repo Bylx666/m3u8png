@@ -1,0 +1,16 @@
+{
+  "name": "m3u8png",
+  "version": "1.0.0",
+  "description": "m3u8文件包含png内容时, 将png内容转化为利于ffmpeg解读的结果并导出新m3u8",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node ./src/index"
+  },
+  "keywords": [
+    "ffmpeg",
+    "m3u8"
+  ],
+  "author": "Subkey",
+  "license": "MPL-2.0"
+}
